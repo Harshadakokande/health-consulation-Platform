@@ -2,7 +2,7 @@
 
 # Hospital Management System - Full Stack Project
 
-This project is a comprehensive **Hospital Management System** featuring a responsive design for both administrators and patients. It includes a backend service and two separate frontend implementations for managing hospital operations and patient interactions.
+This project is a comprehensive **Health-consultation-Platform** featuring a responsive design for both administrators and patients. It includes a backend service and two separate frontend implementations for managing hospital operations and patient interactions.
 
 ## Features
 
@@ -57,11 +57,11 @@ To get started with the project, follow these instructions:
 1. **Clone the repository:**
 
    ```bash
-    git clone https://github.com/Fairooz2150/Hospital-Management-System.git
+    git clone https://github.com/Harshadakokande/Health-consultation-Platform.git
    ```
     - First open Hospital-Management-System folder:
      ```bash
-     cd Hospital-Management-System
+     cd Health-consultation-Platform
      ```
 
 2. **Navigate to each folder and install dependencies:**
